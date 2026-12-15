@@ -6,22 +6,22 @@ tags:
 - Vegetarian
 
 measurements:
-- amount: '240'
+- amount: '120'
   unit: grams
   ingredient: water
-- amount: '17'
+- amount: '8.5'
   unit: grams
   ingredient: active dry yeast
-- amount: '4'
+- amount: '2'
   unit: grams
   ingredient: granulated white sugar
-- amount: '36'
+- amount: '18'
   unit: grams
   ingredient: vegetable oil
-- amount: '3'
+- amount: '1.5'
   unit: grams
   ingredient: salt
-- amount: '240'
+- amount: '120'
   unit: grams
   ingredient: all-purpose flour
 

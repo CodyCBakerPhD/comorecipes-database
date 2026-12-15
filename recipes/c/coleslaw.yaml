@@ -6,22 +6,22 @@ tags:
 - Side
 
 measurements:
-- amount: '42'
+- amount: '34'
   unit: grams
   ingredient: avocado oil
-- amount: '45'
+- amount: '36'
   unit: grams
   ingredient: apple cider vinegar
-- amount: '18'
+- amount: '14'
   unit: grams
   ingredient: granulated white sugar
-- amount: '0.5'
+- amount: '0.4'
   unit: grams
   ingredient: dry mustard
-- amount: '5'
+- amount: '4'
   unit: grams
   ingredient: salt and ground black pepper
-- amount: '1'
+- amount: '0.8'
   unit: portions
   ingredient: coleslaw mix (1/2 lb.)
 

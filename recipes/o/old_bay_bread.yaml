@@ -1,0 +1,25 @@
+name: Old Bay Bread
+
+tags:
+- American
+- Vegetarian
+- Side
+
+measurements:
+- amount: '1'
+  unit: portions
+  prefix: sliced
+  ingredient: baguette
+  recipe: baguette
+- amount: '28'
+  unit: grams
+  ingredient: unsalted butter
+  suffix: ', softened'
+- amount: '1.2'
+  unit: grams
+  ingredient: Old Bay seasoning
+
+instructions:
+- Mix the Old Bay into the butter.
+- Lather onto the baguette slices.
+- Toast.
